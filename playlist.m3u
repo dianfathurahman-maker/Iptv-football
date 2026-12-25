@@ -1,0 +1,117 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="beINSports.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 1 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 2 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 3 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports4.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 4 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports5.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 5 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports6.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 6 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports7.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 7 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports8.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 8 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports9.qa@MENA" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 9 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@France" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 1 France (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports English 1 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsNews.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports News (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 1 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 2 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSeries1.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Series 1 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSeries2.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Series 2 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Movies 1 Premiere (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Movies 2 Action (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Movies 3 Drama (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Movies 4 Family (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 tvg-id="beINDrama1.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Drama 1 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINGourmet.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Gourmet (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
+#EXTINF:-1 tvg-id="JeemTV.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=jeemtv.com&sz=128",JeemTV (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=baraem.tv&sz=128",Baraem (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa@France" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports 2 France
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
+#EXTINF:-1 tvg-id="beINSportsEnglish2.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 tvg-id="beINSportsXtra3.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 3 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra4.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 4 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra5.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 5 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra6.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 6 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra7.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 7 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra8.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 8 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra9.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN Sports Xtra 9 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+#EXTINF:-1 tvg-id="QatarTelevision.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=qtv.qa&sz=128",Qatar Television (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8
+#EXTINF:-1 tvg-id="QatarTelevision2.qa@SD" tvg-logo="https://www.google.com/s2/favicons?domain=qtv.qa&sz=128",Qatar Television 2 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8
+#EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-logo="https://www.google.com/s2/favicons?domain=bein.com&sz=128",beIN 4K (2160p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://www.google.com/s2/favicons?domain=dazn.com&sz=128",DAZN 1 FHD
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://www.google.com/s2/favicons?domain=pluto.tv&sz=128",Custom IPTV
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://www.google.com/s2/favicons?domain=fubo.tv&sz=128",Fubo Sports Network
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://www.google.com/s2/favicons?domain=sportschannel.com&sz=128",Sports Channel 116
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://www.google.com/s2/favicons?domain=foxsports.com&sz=128",FOX Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://www.google.com/s2/favicons?domain=espn.com&sz=128",ESPN 2 HD
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=sky.it&sz=128",Sky Sport Uno
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=dazn.com&sz=128",DAZN 3 España
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=dazn.com&sz=128",DAZN 1
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=sky.it&sz=128",Sky Sport Calcio
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-calcio/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 1" group-title="Sports" tvg-logo="https://www.google.com/s2/favicons?domain=ziggosport.nl&sz=128",Ziggo Sport 1
+http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2560/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport2.nl@HD" group-title="ZIGGO SPORT" tvg-logo="https://www.google.com/s2/favicons?domain=ziggosport.nl&sz=128",Ziggo Sport 2 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport3.nl@HD" group-title="ZIGGO SPORT" tvg-logo="https://www.google.com/s2/favicons?domain=ziggosport.nl&sz=128",Ziggo Sport 3 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport4.nl@HD" group-title="ZIGGO SPORT" tvg-logo="https://www.google.com/s2/favicons?domain=ziggosport.nl&sz=128",Ziggo Sport 4 (720p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport5.nl@HD" group-title="ZIGGO SPORT" tvg-logo="https://www.google.com/s2/favicons?domain=ziggosport.nl&sz=128",Ziggo Sport 5 (720p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport6.nl@HD" group-title="ZIGGO SPORT" tvg-logo="https://www.google.com/s2/favicons?domain=ziggosport.nl&sz=128",Ziggo Sport 6 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 4 Spain" group-title="Sports" tvg-logo="https://www.google.com/s2/favicons?domain=dazn.com&sz=128",DAZN 4 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_4/index.m3u8
+#EXTINF:-1 tvg-name="DAZN TV" group-title="DAZN" tvg-logo="https://www.google.com/s2/favicons?domain=dazn.com&sz=128",DAZN TV
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
+#EXTINF:-1 tvg-name="CCTV-5" group-title="CCTV Sports" tvg-logo="https://www.google.com/s2/favicons?domain=cctv.com&sz=128",CCTV-5
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="CCTV Sports" tvg-logo="https://www.google.com/s2/favicons?domain=cctv.com&sz=128",CCTV-5+
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
+#EXTINF:-1 tvg-name="CCTV Fengyun Football" group-title="CCTV Sports" tvg-logo="https://www.google.com/s2/favicons?domain=cctv.com&sz=128",CCTV Fengyun Football
+http://173.208.212.130:8181/720p/fyzq.m3u8
