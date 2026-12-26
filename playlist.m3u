@@ -115,3 +115,5 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 #EXTINF:-1 tvg-name="CCTV Fengyun Football" group-title="CCTV Sports" tvg-logo="https://www.google.com/s2/favicons?domain=cctv.com&sz=128",CCTV Fengyun Football
 http://173.208.212.130:8181/720p/fyzq.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MBC Action" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/MBC_Action_Logo.png" group-title="Entertainment",MBC Action
+http://185.9.2.18/chid_378/index.m3u8
