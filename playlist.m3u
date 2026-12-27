@@ -115,3 +115,15 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 #EXTINF:-1 tvg-name="CCTV Fengyun Football" group-title="CCTV Sports" tvg-logo="https://www.google.com/s2/favicons?domain=cctv.com&sz=128",CCTV Fengyun Football
 http://173.208.212.130:8181/720p/fyzq.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 Turkey" group-title="beIN Turkey FHD",beIN Sports 1
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 2 Turkey" group-title="beIN Turkey FHD",beIN Sports 2
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 3 Turkey" group-title="beIN Turkey FHD",beIN Sports 3
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 4 Turkey" group-title="beIN Turkey FHD",beIN Sports 4
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Max 1 Turkey" group-title="beIN Turkey Extra",beIN Sports Max 1
+https://andro.evrenesoglu255.click/checklist/androstreamlivebsm1.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Max 2 Turkey" group-title="beIN Turkey Extra",beIN Sports Max 2
+https://one.04bf112a615942b1.sbs/yayinbm2.m3u8
