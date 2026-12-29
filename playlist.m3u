@@ -27,5 +27,3 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.U.US" tvg-name="ESPNU USA" tvg-logo="https://a.espncdn.com/favicon.ico" group-title="ESPN USA",ESPNU USA
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="FOX.Sports.1.US" tvg-name="FOX SPORTS 1 USA" tvg-logo="https://www.foxsports.com/favicon.ico" group-title="FOX SPORTS USA",FOX SPORTS 1 USA
-https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
