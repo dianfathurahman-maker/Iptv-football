@@ -33,3 +33,6 @@ http://190.60.40.165:1010/play/0kpe/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica" tvg-name="ESPN 2 LATIN AMERICA" tvg-logo="https://a.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fespn_logos%2Fespn2_red.png" group-title="ESPN LATIN AMERICA",🇨🇴 ESPN 2 LATIN AMERICA
 http://181.205.130.194:4000/play/a07i
 
+#EXTINF:-1 tvg-id="DAZN TV" tvg-name="DAZN TV" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Dazzn.png" group-title="SPORTS",DAZN TV
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
+
