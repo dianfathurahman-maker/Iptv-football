@@ -36,3 +36,5 @@ http://181.205.130.194:4000/play/a07i
 #EXTINF:-1 tvg-id="DAZN TV" tvg-name="DAZN TV" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Dazzn.png" group-title="SPORTS",DAZN TV
 https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
 
+#EXTINF:-1 tvg-name="Sky Sport Mix" tvg-logo="" group-title="Sky Sport",Sky Sport Mix
+http://15.204.22.117:80/stream/824/index.m3u8
